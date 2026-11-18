@@ -1,0 +1,22 @@
+# Environment for the skin lesion segmentation notebook.
+# torch/torchvision below are the AMD ROCm builds used on this machine.
+# For an NVIDIA or CPU machine, install the matching torch build instead
+# (see https://pytorch.org), then install the rest with:
+#   pip install -r requirements.txt
+
+torch==2.10.0.dev20251031+rocm6.4
+torchvision==0.25.0.dev20251113+rocm6.4
+segmentation-models-pytorch==0.5.0
+albumentations==2.0.8
+opencv-python-headless==5.0.0.93
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+tqdm==4.70.1
+torchinfo==1.8.0
+ipywidgets==8.1.9
+ipykernel==7.4.0
+jupyterlab==4.6.5
