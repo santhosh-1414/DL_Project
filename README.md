@@ -1,8 +1,6 @@
-# DV2586 Deep Machine Learning Project
-
-# Name: Santhosh Birada
-# Email: sabi23@student.bth.se
-# coordination number: 20030726-T057
+Deep Machine Learning Project
+Santhosh Birada
+Email:sabi23@student.bth.se
 
 ## Transfer Learning for Skin Lesion Segmentation: Comparing Pretrained CNN Encoders combined with a U-Net decoder on ISIC 2018 dataset
 
